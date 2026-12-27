@@ -909,6 +909,16 @@
     }
   .connect-line { margin: 14px 0 0; max-width: 34ch; font-size: 1.0625rem; line-height: 1.5; color: inherit; opacity: 0.86; text-wrap: pretty; }
     @media (min-width: 1000px) { .connect-line { font-size: clamp(1.05rem, 1.25vw, 1.45rem); } }
+    /* Wide screens: the archive button sits beside the text, under the last years of the timeline */
+    @media (min-width: 1000px) {
+      .tl-block { --b: clamp(56px, 12.5vh, 170px); }
+      .tl-link { margin-top: 18px; }
+    }
+    @media (min-width: 1200px) {
+      .tl-detail:has(.tl-link) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 40px; align-content: start; }
+      .tl-detail:has(.tl-link) > p { grid-column: 1; }
+      .tl-detail .tl-link { grid-column: 2; grid-row: 1 / 4; align-self: center; margin: 0; }
+    }
   </style>
 </head>
 <body>
@@ -1115,7 +1125,7 @@
         <div class="contact-body">
           <div class="contact-list">
             <!-- LinkedIn Profile -->
-            <a href="https://www.linkedin.com/in/erez-bader" target="_blank" rel="noopener noreferrer" class="contact-row" id="contact-linkedin">
+            <a href="https://www.linkedin.com/in/erez-bader-013847a2/" target="_blank" rel="noopener noreferrer" class="contact-row" id="contact-linkedin">
               <div class="contact-info">
                 <span class="contact-label">LinkedIn Profile</span>
                 <span class="contact-sub">Profile and messages</span>
@@ -1165,7 +1175,7 @@
       ======================================================================= */
       var SITE_CONFIG = {
         email: 'bader.erez@gmail.com',
-        linkedinUrl: 'https://www.linkedin.com/in/erez-bader',
+        linkedinUrl: 'https://www.linkedin.com/in/erez-bader-013847a2/',
         wixUrl: 'https://badererez.wixsite.com/portfolio/projects-',
         mscUrl: 'msc.html',
         githubUrl: '' // Leave empty to hide GitHub row
